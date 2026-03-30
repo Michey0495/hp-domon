@@ -48,6 +48,49 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Kaisei+Opti:wght@400;700&family=Zen+Maru+Gothic:wght@300;400;500;700&display=swap"
           rel="stylesheet"
         />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Restaurant",
+              name: "土紋",
+              description:
+                "津軽郷土料理と地酒「豊盃」の店。いがめんち、にしんの切り込み、たらたまなど。",
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: "大字代官町99",
+                addressLocality: "弘前市",
+                addressRegion: "青森県",
+                postalCode: "036-8196",
+                addressCountry: "JP",
+              },
+              telephone: "0172-36-3059",
+              servesCuisine: "津軽郷土料理",
+              priceRange: "¥4,000〜¥6,000",
+              openingHoursSpecification: {
+                "@type": "OpeningHoursSpecification",
+                dayOfWeek: [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday",
+                  "Saturday",
+                ],
+                opens: "17:30",
+                closes: "23:00",
+              },
+              paymentAccepted: "Cash",
+              url: "https://hp-domon.vercel.app",
+              geo: {
+                "@type": "GeoCoordinates",
+                latitude: 40.603975,
+                longitude: 140.479528,
+              },
+            }),
+          }}
+        />
       </head>
       <body className="antialiased">
         <Header />

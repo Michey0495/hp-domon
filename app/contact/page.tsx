@@ -84,7 +84,7 @@ export default function ContactPage() {
         <RevealSection>
           <div className="relative aspect-[16/9] w-full overflow-hidden border border-white/10">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3100!2d140.4633!3d40.5933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z5Zyf57SL!5e0!3m2!1sja!2sjp!4v1700000000000"
+              src="https://www.google.com/maps/embed?pb=!1m2!2m1!1z5Zyf57SLIOW8mOWJjeW4guS7o-WumOeUujk5"
               width="100%"
               height="100%"
               style={{ border: 0, filter: "grayscale(0.3) contrast(1.1)" }}

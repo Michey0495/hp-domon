@@ -8,5 +8,6 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
+    sitemap: "https://hp-domon.vercel.app/sitemap.xml",
   };
 }
